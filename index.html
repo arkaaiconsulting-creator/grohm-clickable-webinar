@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#063b91">
+  <meta name="description" content="GROHM Technology — Enterprise Agentic AI webinar. Starting from January. Limited seats.">
+  <title>GROHM Technology | Enterprise Agentic AI Webinar</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 22px 12px 34px;
+      background: #eef5ff; color: #09285f;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .wrap { width: min(100%, 980px); margin: 0 auto; }
+    .hint {
+      text-align: center; margin: 0 auto 14px; font-size: 14px;
+      line-height: 1.45; color: #294b7e;
+    }
+    .flyer {
+      position: relative; width: 100%; margin: 0 auto;
+      line-height: 0; box-shadow: 0 14px 42px rgba(10,45,100,.18);
+      border-radius: 10px; overflow: hidden; background: white;
+    }
+    .flyer img { display:block; width:100%; height:auto; }
+    .hotspot {
+      position:absolute; display:block; z-index:2;
+      border-radius: 18px; background: rgba(255,255,255,0);
+      outline: 0;
+    }
+    .hotspot:focus-visible { outline: 3px solid #ffbd20; outline-offset: 2px; }
+    /* Hotspots are aligned to the Enroll Now button and website address on the supplied flyer. */
+    .enroll { left:42.3%; top:80.1%; width:39.4%; height:7.0%; }
+    .website { left:9.7%; top:91.9%; width:30.1%; height:5.6%; }
+    .fallback {
+      display:flex; gap:12px; flex-wrap:wrap; justify-content:center;
+      margin:18px auto 0;
+    }
+    .fallback a {
+      display:inline-block; padding:13px 20px; border-radius:10px;
+      background:#0756c9; color:#fff; text-decoration:none;
+      font-size:14px; font-weight:700;
+    }
+    .fallback a.secondary { background:#fff; color:#0756c9; border:2px solid #8ab9ff; }
+    .note { text-align:center; color:#5b7194; font-size:12px; margin-top:13px; }
+    @media (max-width:520px) {
+      body { padding:10px 6px 24px; }
+      .hint { font-size:12px; }
+      .flyer { border-radius:5px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="hint">Tap <strong>ENROLL NOW</strong> on the flyer to register, or tap the website address to visit GROHM.</p>
+    <div class="flyer">
+      <img src="grohm-enterprise-agentic-ai-flyer.png" alt="GROHM Technology Enterprise Agentic AI webinar flyer">
+      <a class="hotspot enroll" href="https://docs.google.com/forms/d/e/1FAIpQLSc0Yn3nVrWQqwI28nS5DRzaeRqs29AXg9gXVH-k3uzgtWEpVg/viewform?usp=header" target="_blank" rel="noopener"
+         aria-label="Enroll now — open GROHM webinar registration form" title="Enroll Now"></a>
+      <a class="hotspot website" href="https://www.grohmtechnology.com" target="_blank" rel="noopener"
+         aria-label="Visit GROHM Technology website" title="Visit GROHM website"></a>
+    </div>
+    <nav class="fallback" aria-label="Webinar links">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSc0Yn3nVrWQqwI28nS5DRzaeRqs29AXg9gXVH-k3uzgtWEpVg/viewform?usp=header" target="_blank" rel="noopener">ENROLL NOW</a>
+      <a class="secondary" href="https://www.grohmtechnology.com" target="_blank" rel="noopener">VISIT GROHM WEBSITE</a>
+    </nav>
+    <p class="note">GROHM Technology · Enterprise Agentic AI Webinar Series</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+GROHM TECHNOLOGY — CLICKABLE WEBINAR FLYER
+==========================================
+
+WHAT THIS WEBSITE DOES
+- Displays your supplied GROHM webinar flyer as one image.
+- Makes the visible ENROLL NOW button clickable and links it to your Google Form.
+- Makes the website address area clickable and links to grohmtechnology.com.
+- Includes two backup buttons underneath for accessibility/mobile use.
+
+LINK TARGETS
+Registration: https://docs.google.com/forms/d/e/1FAIpQLSc0Yn3nVrWQqwI28nS5DRzaeRqs29AXg9gXVH-k3uzgtWEpVg/viewform?usp=header
+Website: https://www.grohmtechnology.com
+
+FREE PUBLISHING WITH GITHUB PAGES
+---------------------------------
+This package is ready for GitHub Pages. I have created the files, but have NOT published
+them because I cannot sign in to or publish inside your GitHub account from this chat.
+
+1. Sign in at https://github.com (create a free account if needed).
+2. Click + > New repository.
+3. Repository name: grohm-clickable-webinar
+4. Choose Public, then Create repository.
+5. Click Add file > Upload files.
+6. Upload BOTH files from this folder:
+   - index.html
+   - grohm-enterprise-agentic-ai-flyer.png
+7. Click Commit changes.
+8. Open repository Settings > Pages.
+9. Under Build and deployment, choose "Deploy from a branch".
+10. Choose branch "main" and folder "/ (root)", then Save.
+11. Wait for GitHub Pages to publish. Your public page URL will be:
+    https://YOUR-GITHUB-USERNAME.github.io/grohm-clickable-webinar/
+
+IMPORTANT
+- GitHub Pages supports free hosting for public repositories.
+- The page will be public to anyone with its link.
+- This does not alter your existing grohmtechnology.com website.
+- No QR code is needed to click the flyer buttons; the webpage overlays clickable areas.
+- The PNG itself, when forwarded as a standalone WhatsApp image, cannot have clickable hotspots.
